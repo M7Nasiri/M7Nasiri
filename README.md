@@ -20,17 +20,16 @@ I focus on **Maintainable APIs**, structured **Business Domain Logic**, and **Mo
 
 ## 💼 Professional & Practical Experience
 
-### 🏢 Software Development Specialist — Faraaz Iran Zamin
-🗓️ *6 Months Formal Experience*
-- Contributed to internal backend workflows, data management, and enterprise software features using the .NET stack.
-
 ### 💻 Client & End-to-End System Development
 🗓️ *Delivered Solutions & Core Systems*
 - **Hospital & Healthcare Management:** Architected end-to-end appointment scheduling, medical document attachments, doctor availability controls, and doctor-rating systems.
-- **Academic & School ERP:** Built comprehensive student lifecycle tracking, enrollment, grading systems, report-card generation, and performance/progress analytics.
+- **School and Student Management System:** Built comprehensive student lifecycle tracking, enrollment, grading systems, report-card generation, and performance/progress analytics.
 - **Service Marketplace (KhedmatSepar):** Engineered customer-to-provider matching, service requests, and workflow coordination using **ASP.NET Core / Razor Pages**.
 - **Financial & Payroll Systems:** Modeled salary, tax calculation, overtime rules, and employee records with strict Object-Oriented paradigms (OOP).
 - **Content & E-Commerce Platforms:** Developed multi-author publishing engines, high-maintainability news portals, and retail shop backends.
+
+### 🏢 Software Development Specialist — Faraaz Iran Zamin
+🗓️ *6 Months Formal Experience*
 
 ---
 
