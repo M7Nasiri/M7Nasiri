@@ -12,7 +12,7 @@
 
 I am a passionate **.NET Software Developer** with hands-on experience designing and delivering comprehensive business and web systems through client engagements.
 
-My background spans designing full-lifecycle applications—ranging from core enterprise management systems (**Hospital & Patient Records**, **Academic ERP & Grading**, and **Payroll/HR**) to modular web architectures and collaborative platforms (**KhedmatSepar Service Marketplace**, **Multi-Author Blogging**, and **E-Commerce**).
+My background spans designing full-lifecycle applications—ranging from core enterprise management systems (**Hospital & Patient Records**, **Academic & Grading**, and **Payroll/HR**) to modular web architectures and collaborative platforms (**KhedmatSepar Service Marketplace**, **Multi-Author Blogging**, and **E-Commerce**).
 
 I focus on **Maintainable APIs**, structured **Business Domain Logic**, and **Modular Event-Driven Architectures**, actively utilizing **ASP.NET Core (Web APIs & Razor Pages)**, **C#**, **Windows Forms**.
 
